@@ -1,0 +1,16 @@
+- [x] Add getAllOnlineUsers function in redisService.js to fetch all online user IDs from Redis
+- [x] Add getAllOnlineUsers endpoint in userController.js to return populated user data for online users
+- [x] Update userRoutes.js to include the new endpoint
+- [x] Modify typingEvents.js to store typing status in Redis for persistence and real-time updates
+- [x] Update SocketContext.js to fetch typing status from Redis on connection and listen for updates
+- [x] Add a section in ChatList.js to display all online users fetched from the new endpoint
+- [x] Test the online users display and typing indicators
+- [ ] Add Redis Pub/Sub functions (publish, subscribe) to redisService.js
+- [ ] Add Redis Streams functions for message persistence and consumption
+- [ ] Modify messageEvents.js to publish messages to Redis instead of direct Socket.IO
+- [ ] Create a message consumer service that subscribes to Pub/Sub channels
+- [ ] Implement message caching in Redis with TTL
+- [ ] Update message retrieval to check Redis cache first
+- [ ] Ensure messages are eventually persisted to MongoDB via background processing
+- [ ] Update SocketContext.js to handle messages from Redis Pub/Sub
+- [ ] Test the new architecture with multiple server instances
